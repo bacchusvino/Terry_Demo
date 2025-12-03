@@ -111,12 +111,11 @@
             width: 100%;
             height: auto;
             display: block;
-            filter: grayscale(20%);
-            transition: filter 0.3s ease;
+            transition: transform 0.3s ease;
         }
 
         .image-frame:hover img {
-            filter: grayscale(0%);
+            transform: scale(1.02);
         }
 
         .hero-eyebrow {
@@ -253,8 +252,31 @@
         }
 
         .about-content {
-            max-width: 800px;
+            max-width: 1100px;
             margin: 0 auto;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .about-image {
+            position: sticky;
+            top: 40px;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        .about-text-wrapper {
+            /* Text container */
         }
 
         .about-quote {
@@ -671,6 +693,18 @@
                 padding: 80px 24px;
             }
 
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .about-image {
+                position: relative;
+                top: 0;
+                max-width: 280px;
+                margin: 0 auto;
+            }
+
             .services-grid, .media-grid {
                 grid-template-columns: 1fr;
             }
@@ -720,7 +754,7 @@
                 </div>
                 <div class="hero-image">
                     <div class="image-frame">
-                        <img src="https://terryweber.netlify.app/img/terry-weber-headshot.jpeg" alt="Terry Weber, CEO and Board Director" />
+                        <img src="img/terry-weber-blog-article.webp" alt="Terry Weber, CEO and Board Director" />
                     </div>
                 </div>
             </div>
@@ -753,13 +787,20 @@
     <!-- ABOUT - THE NUN STORY -->
     <section class="about">
         <div class="about-content">
-            <p class="about-quote">"Don't learn how to type."</p>
-            <div class="about-text">
-                <p>That was the advice a nun gave me when I was 19. She didn't mean "don't be helpful." She meant "Don't get stuck doing the administration. Be the one making the decisions."</p>
-                <p>That advice took me from the factory floor of an auto parts manufacturer to the C-Suite of a NASDAQ-listed biotech company.</p>
-                <p>I've spent three decades refusing to sit on the sidelines. When a company is in trouble, when the culture is broken, when the IPO is at risk—I don't write the memo about it. I fix it.</p>
-                <p>From heavy manufacturing to luxury retail to healthcare, I've transformed companies across industries. I've taken a hormone therapy company public. I've restructured boards that were "asleep at the wheel." I've bridged the gap between genius founders and institutional money.</p>
-                <p>I'm not a consultant. I'm a fixer.</p>
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="img/terry-weber-headshot.jpeg" alt="Terry Weber" />
+                </div>
+                <div class="about-text-wrapper">
+                    <p class="about-quote">"Don't learn how to type."</p>
+                    <div class="about-text">
+                        <p>That was the advice a nun gave me when I was 19. She didn't mean "don't be helpful." She meant "Don't get stuck doing the administration. Be the one making the decisions."</p>
+                        <p>That advice took me from the factory floor of an auto parts manufacturer to the C-Suite of a NASDAQ-listed biotech company.</p>
+                        <p>I've spent three decades refusing to sit on the sidelines. When a company is in trouble, when the culture is broken, when the IPO is at risk—I don't write the memo about it. I fix it.</p>
+                        <p>From heavy manufacturing to luxury retail to healthcare, I've transformed companies across industries. I've taken a hormone therapy company public. I've restructured boards that were "asleep at the wheel." I've bridged the gap between genius founders and institutional money.</p>
+                        <p>I'm not a consultant. I'm a fixer.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
