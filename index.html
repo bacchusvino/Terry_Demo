@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terry Weber | CEO • Board Director • Corporate Turnaround Specialist</title>
+    <meta name="description" content="Terry Weber transforms companies in crisis. Former CEO who took Biote public on NASDAQ. $199M+ revenue growth. SEC Audit Committee qualified.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #F5D76E;
+            --bg-dark: #1D1D1D;
+            --bg-light: #F9F9F9;
+            --bg-white: #FFFFFF;
+            --text-on-dark: #FFFFFF;
+            --text-on-light: #333333;
+            --text-muted: #666666;
+            --font-headline: 'Oswald', sans-serif;
+            --font-script: 'Dancing Script', cursive;
+            --font-body: 'Montserrat', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-size: 18px;
+            line-height: 1.7;
+            color: var(--text-on-light);
+            background: var(--bg-white);
+        }
+
+        /* ===== HERO SECTION - MEL ROBBINS STYLE ===== */
+        .hero {
+            background: var(--bg-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(135deg, transparent 0%, rgba(245, 215, 110, 0.03) 100%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-eyebrow {
+            font-family: var(--font-script);
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            display: block;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero h1 {
+            font-family: var(--font-headline);
+            font-size: clamp(3rem, 8vw, 5.5rem);
+            font-weight: 700;
+            color: var(--text-on-dark);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .hero h1 .highlight {
+            color: var(--primary-color);
+            position: relative;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .hero-stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 3rem;
+            animation: fadeInUp 0.8s ease-out 0.6s both;
+        }
+
+        .stat {
+            text-align: left;
+        }
+
+        .stat-number {
+            font-family: var(--font-headline);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            display: block;
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-cta {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--bg-dark);
+            font-family: var(--font-headline);
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 18px 40px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease-out 0.8s both;
+        }
+
+        .hero-cta:hover {
+            background: var(--text-on-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(245, 215, 110, 0.3);
+        }
+
+        /* ===== LEAD MAGNET BAR ===== */
+        .lead-bar {
+            background: var(--primary-color);
+            padding: 30px 40px;
+            text-align: center;
+        }
+
+        .lead-bar-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .lead-bar p {
+            font-family: var(--font-headline);
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--bg-dark);
+            margin: 0;
+        }
+
+        .lead-bar a {
+            background: var(--bg-dark);
+            color: var(--text-on-dark);
+            font-family: var(--font-headline);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 12px 24px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .lead-bar a:hover {
+            background: var(--text-on-light);
+        }
+
+        /* ===== ABOUT SECTION - AMY STYLE ===== */
+        .about {
+            background: var(--bg-light);
+            padding: 100px 40px;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-quote {
+            font-family: var(--font-script);
+            font-size: 2.5rem;
+            color: var(--bg-dark);
+            margin-bottom: 2rem;
+            line-height: 1.3;
+        }
+
+        .about-text p {
+            font-size: 1.125rem;
+            color: var(--text-on-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p:first-of-type::first-letter {
+            font-family: var(--font-headline);
+            font-size: 4rem;
+            float: left;
+            line-height: 0.8;
+            padding-right: 12px;
+            color: var(--primary-color);
+        }
+
+        /* ===== FEATURED IN ===== */
+        .featured {
+            background: var(--bg-white);
+            padding: 60px 40px;
+            border-top: 1px solid rgba(0,0,0,0.05);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .featured-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .featured-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+
+        .featured-logos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .featured-logos span {
+            font-family: var(--font-headline);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ===== DEPLOYMENT PROTOCOLS ===== */
+        .services {
+            background: var(--bg-dark);
+            padding: 100px 40px;
+        }
+
+        .services-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-eyebrow {
+            font-family: var(--font-script);
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-family: var(--font-headline);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            color: var(--text-on-dark);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 4rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+
+        .service-tag {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--bg-dark);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 6px 12px;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-headline);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-on-dark);
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .service-problem {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.5);
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.7;
+        }
+
+        /* ===== MEDIA CARDS ===== */
+        .media {
+            background: var(--bg-light);
+            padding: 100px 40px;
+        }
+
+        .media-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .media .section-title {
+            color: var(--bg-dark);
+        }
+
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .media-card {
+            background: var(--bg-white);
+            border: 1px solid rgba(0,0,0,0.08);
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .media-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-color: var(--primary-color); /* Yellow pop on hover */
+        }
+
+        .media-tag {
+            display: inline-block;
+            background: var(--bg-dark);
+            color: var(--primary-color);
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 5px 10px;
+            margin-bottom: 1rem;
+        }
+
+        .media-card h4 {
+            font-family: var(--font-headline);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--bg-dark);
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+            line-height: 1.3;
+        }
+
+        .media-source {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .media-card p {
+            font-size: 0.95rem;
+            color: var(--text-on-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .media-link {
+            font-family: var(--font-headline);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--bg-dark);
+            text-decoration: none;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .media-link:hover {
+            color: var(--primary-color);
+        }
+
+        /* ===== QUOTE SECTION ===== */
+        .quote-section {
+            background: var(--bg-dark);
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .quote-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .big-quote {
+            font-family: var(--font-headline);
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 500;
+            color: var(--text-on-dark);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.4;
+            position: relative;
+        }
+
+        .big-quote::before {
+            content: '"';
+            font-family: var(--font-script);
+            font-size: 8rem;
+            color: var(--primary-color);
+            position: absolute;
+            top: -40px;
+            left: -20px;
+            opacity: 0.3;
+        }
+
+        /* ===== CTA SECTION ===== */
+        .cta {
+            background: var(--primary-color);
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta h2 {
+            font-family: var(--font-headline);
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 700;
+            color: var(--bg-dark);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta p {
+            font-size: 1.125rem;
+            color: var(--bg-dark);
+            margin-bottom: 2.5rem;
+            opacity: 0.8;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--bg-dark);
+            color: var(--text-on-dark);
+            font-family: var(--font-headline);
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 18px 50px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: var(--text-on-light);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--bg-dark);
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .footer-name {
+            font-family: var(--font-headline);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-on-dark);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 1rem;
+        }
+
+        .footer-title {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 2rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--text-on-dark);
+        }
+
+        .footer-copy {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 24px;
+            }
+
+            .hero-stats {
+                gap: 24px;
+            }
+
+            .stat {
+                flex: 1 1 45%;
+            }
+
+            .lead-bar-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about, .services, .media, .cta {
+                padding: 80px 24px;
+            }
+
+            .services-grid, .media-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-logos {
+                gap: 30px;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO - MEL ROBBINS STYLE -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-eyebrow">Hey, I'm Terry</span>
+            <h1>I Fix <span class="highlight">Broken</span> Companies</h1>
+            <p class="hero-subtitle">When your board is panicking, your IPO is at risk, or your founder just walked out—I don't write memos about it. I take the controls.</p>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">$199M+</span>
+                    <span class="stat-label">Revenue Growth</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">200%</span>
+                    <span class="stat-label">EBITDA Expansion</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">NASDAQ</span>
+                    <span class="stat-label">IPO Led (BTMD)</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">$1.5B</span>
+                    <span class="stat-label">P&L Experience</span>
+                </div>
+            </div>
+            
+            <a href="#contact" class="hero-cta">Let's Talk →</a>
+        </div>
+    </section>
+
+    <!-- LEAD MAGNET BAR -->
+    <div class="lead-bar">
+        <div class="lead-bar-content">
+            <p>Latest Insight: Why Most Turnarounds Fail in the First 90 Days</p>
+            <a href="#">Read Now →</a>
+        </div>
+    </div>
+
+    <!-- FEATURED IN -->
+    <section class="featured">
+        <div class="featured-content">
+            <p class="featured-label">As Featured In</p>
+            <div class="featured-logos">
+                <span>Forbes</span>
+                <span>USA Today</span>
+                <span>Fast Company</span>
+                <span>NY Times</span>
+                <span>Nasdaq</span>
+                <span>PharmaVOICE</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT - THE NUN STORY -->
+    <section class="about">
+        <div class="about-content">
+            <p class="about-quote">"Don't learn how to type."</p>
+            <div class="about-text">
+                <p>That was the advice a nun gave me when I was 19. She didn't mean "don't be helpful." She meant "Don't get stuck doing the administration. Be the one making the decisions."</p>
+                <p>That advice took me from the factory floor of an auto parts manufacturer to the C-Suite of a NASDAQ-listed biotech company.</p>
+                <p>I've spent three decades refusing to sit on the sidelines. When a company is in trouble, when the culture is broken, when the IPO is at risk—I don't write the memo about it. I fix it.</p>
+                <p>From heavy manufacturing to luxury retail to healthcare, I've transformed companies across industries. I've taken a hormone therapy company public. I've restructured boards that were "asleep at the wheel." I've bridged the gap between genius founders and institutional money.</p>
+                <p>I'm not a consultant. I'm a fixer.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPLOYMENT PROTOCOLS -->
+    <section class="services">
+        <div class="services-content">
+            <span class="section-eyebrow">What's currently broken?</span>
+            <h2 class="section-title">3 Ways to Deploy Terry</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-tag">Critical Transition</span>
+                    <h3>The Interim Commander</h3>
+                    <p class="service-problem">"The founder just left." "We're bleeding cash." "We need to prep for IPO in 6 months."</p>
+                    <p>For companies in critical transition. I step in, stabilize the P&L, calm the investors, and set the strategy for the permanent successor.</p>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-tag">Governance & Audit</span>
+                    <h3>The Board Director</h3>
+                    <p class="service-problem">"Our board is asleep at the wheel." "We have no audit committee." "We need diversity but also grit."</p>
+                    <p>I don't sit on boards to drink coffee. I build the Audit and Compensation committees that protect shareholder value and keep you out of court. SEC qualified.</p>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-tag">Strategic Advisory</span>
+                    <h3>The Founder Whisperer</h3>
+                    <p class="service-problem">"The founder has great vision but no process." "The founder is emotionally volatile."</p>
+                    <p>Founders are the engine, but they can also be the bottleneck. I help founders professionalize their operations without killing their creative spirit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEDIA CARDS -->
+    <section class="media">
+        <div class="media-content">
+            <span class="section-eyebrow" style="color: var(--bg-dark);">The Turnaround Collection</span>
+            <h2 class="section-title">Terry's Playbook</h2>
+            
+            <div class="media-grid">
+                <div class="media-card">
+                    <span class="media-tag">Women's Health</span>
+                    <h4>Biote CEO Breaks Down Barriers in Women's Health</h4>
+                    <p class="media-source">PharmaVOICE • January 2022</p>
+                    <p>From manufacturing to lingerie to healthcare—the unconventional path to leading a hormone therapy revolution.</p>
+                    <a href="#" class="media-link">Read Article →</a>
+                </div>
+                
+                <div class="media-card">
+                    <span class="media-tag">Executive Leadership</span>
+                    <h4>5 Things You Need to Succeed as a Senior Executive</h4>
+                    <p class="media-source">Authority Magazine</p>
+                    <p>"Always lead with data" and "Women are not mini-men"—tactical advice for the C-Suite.</p>
+                    <a href="#" class="media-link">Read Article →</a>
+                </div>
+                
+                <div class="media-card">
+                    <span class="media-tag">Turnaround Strategy</span>
+                    <h4>The Value of Investing in Women's Health</h4>
+                    <p class="media-source">Nasdaq • April 2022</p>
+                    <p>Terry explains to Wall Street why the $600B menopause market is the next blue ocean for investors.</p>
+                    <a href="#" class="media-link">Read Article →</a>
+                </div>
+                
+                <div class="media-card">
+                    <span class="media-tag">Personal Story</span>
+                    <h4>Booming Business in Controversial Psychiatry</h4>
+                    <p class="media-source">OC Business Journal • 2019</p>
+                    <p>How treating her daughter when others couldn't led Terry to become CEO of Amen Clinics.</p>
+                    <a href="#" class="media-link">Read Article →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIG QUOTE -->
+    <section class="quote-section">
+        <div class="quote-content">
+            <p class="big-quote">I was in the business of helping multi-billion-dollar companies pivot to safety and innovation long before it became synonymous with agile business practices.</p>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact">
+        <div class="cta-content">
+            <h2>Ready for Board-Level Impact?</h2>
+            <p>Whether you need an interim commander, a board director who actually shows up, or someone to professionalize your founder's vision—let's talk.</p>
+            <a href="mailto:terry@terryweber.com" class="cta-button">Start the Conversation →</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-name">Terry Weber</p>
+            <p class="footer-title">CEO • Board Director • Corporate Turnaround Specialist</p>
+            <div class="footer-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">Email</a>
+                <a href="#">Download Bio</a>
+            </div>
+            <p class="footer-copy">© 2024 Terry Weber. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
