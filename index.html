@@ -67,10 +67,56 @@
         }
 
         .hero-content {
-            max-width: 900px;
+            max-width: 1200px;
             margin: 0 auto;
             position: relative;
             z-index: 1;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text {
+            /* Text content container */
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeInUp 0.8s ease-out 0.3s both;
+        }
+
+        .image-frame {
+            position: relative;
+            max-width: 400px;
+        }
+
+        .image-frame::before {
+            content: '';
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            right: 15px;
+            bottom: 15px;
+            border: 4px solid var(--primary-color);
+            z-index: -1;
+        }
+
+        .image-frame img {
+            width: 100%;
+            height: auto;
+            display: block;
+            filter: grayscale(20%);
+            transition: filter 0.3s ease;
+        }
+
+        .image-frame:hover img {
+            filter: grayscale(0%);
         }
 
         .hero-eyebrow {
@@ -591,12 +637,29 @@
                 padding: 60px 24px;
             }
 
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .hero-image {
+                order: -1; /* Photo first on mobile */
+            }
+
+            .image-frame {
+                max-width: 280px;
+                margin: 0 auto;
+            }
+
             .hero-stats {
                 gap: 24px;
+                justify-content: center;
             }
 
             .stat {
                 flex: 1 1 45%;
+                text-align: center;
             }
 
             .lead-bar-content {
@@ -628,30 +691,39 @@
     <!-- HERO - MEL ROBBINS STYLE -->
     <section class="hero">
         <div class="hero-content">
-            <span class="hero-eyebrow">Hey, I'm Terry</span>
-            <h1>I Fix <span class="highlight">Broken</span> Companies</h1>
-            <p class="hero-subtitle">When your board is panicking, your IPO is at risk, or your founder just walked out—I don't write memos about it. I take the controls.</p>
-            
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-number">$199M+</span>
-                    <span class="stat-label">Revenue Growth</span>
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <span class="hero-eyebrow">Hey, I'm Terry</span>
+                    <h1>I Fix <span class="highlight">Broken</span> Companies</h1>
+                    <p class="hero-subtitle">When your board is panicking, your IPO is at risk, or your founder just walked out—I don't write memos about it. I take the controls.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">$199M+</span>
+                            <span class="stat-label">Revenue Growth</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">200%</span>
+                            <span class="stat-label">EBITDA Expansion</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">NASDAQ</span>
+                            <span class="stat-label">IPO Led (BTMD)</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">$1.5B</span>
+                            <span class="stat-label">P&L Experience</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="hero-cta">Let's Talk →</a>
                 </div>
-                <div class="stat">
-                    <span class="stat-number">200%</span>
-                    <span class="stat-label">EBITDA Expansion</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">NASDAQ</span>
-                    <span class="stat-label">IPO Led (BTMD)</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">$1.5B</span>
-                    <span class="stat-label">P&L Experience</span>
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <img src="https://terryweber.netlify.app/img/terry-weber-headshot.jpeg" alt="Terry Weber, CEO and Board Director" />
+                    </div>
                 </div>
             </div>
-            
-            <a href="#contact" class="hero-cta">Let's Talk →</a>
         </div>
     </section>
 
